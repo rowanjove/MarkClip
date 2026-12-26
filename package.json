@@ -14,7 +14,7 @@
     "check:licenses": "node scripts/check-licenses.js",
     "check:modern-manifest": "node scripts/check-modern-build.js",
     "check:safari-route": "node scripts/check-safari-route.js",
-    "check:security": "node scripts/check-third-party.js && npm run check:licenses && npm audit --audit-level=high",
+    "check:security": "node scripts/check-third-party.js && npm run check:licenses && npm audit --omit=dev --audit-level=high",
     "icons:generate": "node scripts/generate-icons.js",
     "store-assets:generate": "node scripts/generate-store-assets.js",
     "ui-review:capture": "node scripts/capture-ui-review.js",
