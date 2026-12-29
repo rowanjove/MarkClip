@@ -1,6 +1,6 @@
 # 页摘隐私政策
 
-最后更新：2026-09-09
+最后更新于 2026-12-29
 
 页摘默认在浏览器本地完成网页读取、Defuddle/Readability 识别、标准化、Markdown 渲染和 ZIP 生成，不需要账户、后端或遥测。网页内容、浏览历史、Markdown、剪贴板和诊断不会自动上传。
 
@@ -9,6 +9,8 @@
 - `activeTab`：用户主动点击扩展时读取当前页。
 - `scripting`：按需注入本地 bootstrap；不会静态注入所有网页。
 - `storage`：保存设置、Recipe、模板和权限偏好。
+- `clipboardWrite` 用于在用户点击复制时写入 Markdown。
+- `sidePanel` 用于在浏览器侧边栏展示预览、编辑器和批量任务。
 - `contextMenus` / `commands`：用户主动触发右键菜单或快捷键。
 - `downloads`：用户主动保存 Markdown 或 ZIP。
 - `optional_host_permissions`（Chrome）/`optional_permissions`（Firefox）：仅在用户开启站点或全站悬浮、明确进行需要多页读取的批量操作，或主动启用 AI 并配置服务地址时请求；关闭时撤销并注销动态脚本。
