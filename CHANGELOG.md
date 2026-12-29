@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.1 - 2026-12-29
+
+- Refresh the pinned HTML parsing dependencies and rebuild both browser archives. Extension permissions are unchanged.
+
 ## 1.5.0 - 2026-09-09
 
 统一第二代架构升级：
